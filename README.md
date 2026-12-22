@@ -3,9 +3,6 @@
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=donrichards&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
-  <a href="https://twitter.com/highlander411" target="_blank">
-    <img src="https://img.shields.io/twitter/follow/highlander411?logo=twitter&style=for-the-badge" alt="Twitter Follow" />
-  </a>
 </p>
 
 ---
@@ -13,9 +10,10 @@
 ### 👨‍💻 About Me
 
 - 💼 Currently developing **Digital Collections and Institutional Repositories at [Johns Hopkins University](https://digital.library.jhu.edu)**
-- 🌐 Active contributor to **Islandora** and **ISLE-dc** projects, improving digital repository solutions for academic libraries
+- 🌐 Former contributor to the **Islandora** and **ISLE-dc** projects, improving digital repository solutions for academic libraries
+- 🤝 Active contributor to the **[CaRCC AI Facilitation Materials Working Group](https://carcc.org/ai-facilitation-materials-working-group/)**, helping produce resources such as the **[CaRCC AI Facilitation Handbook](https://carcc.github.io/CaRCC-AI-Facilitation-Handbook/)**
+- 🔬 Researching **AI products** for faculty and researchers, providing guidance and **product evaluations** to help them choose and use AI tools
 - 📘 Co-author of **tutorials and open-source guides** on my [GitHub Gists](https://gist.github.com/DonRichards)
-- ⚙️ Actively experimenting with **AI solutions** to enhance repository management and data interoperability in digital libraries
 
 ---
 
@@ -27,7 +25,8 @@ If you're interested in Islandora, Drupal, or custom repository solutions, check
 ### 🚀 Skills & Technologies
 
 - **Languages:** Python, PHP, JavaScript, SQL
-- **Platforms & Tools:** Docker, Kubernetes, AWS, Traefik, Grafana, Solr, Lucene, Islandora, Dataverse
+- **Platforms & Tools:** Docker, Kubernetes, AWS, Traefik, Grafana, Solr, Lucene, Islandora, Drupal, Dataverse
+- **AI & Data:** Retrieval-Augmented Generation (RAG), LangChain, OpenAI API, Pinecone, Whisper, Semantic Search
 - **Libraries & Frameworks:** Express.js, TensorFlow, Scikit-Learn, Pandas
 - **Others:** OpenCV, Selenium, Linux, Vagrant
 
@@ -37,7 +36,7 @@ If you're interested in Islandora, Drupal, or custom repository solutions, check
 - 📧 Email: [DonRichards@jhu.edu](mailto:DonRichards@jhu.edu)
 - 🌐 [LinkedIn](https://www.linkedin.com/in/donlrichards/)
 - 📝 [Gists](https://gist.github.com/DonRichards) for tutorials and sample scripts
-- 🐦 [Twitter](https://twitter.com/highlander411) | 💻 [Dev.to](https://dev.to/donrichards) | 📷 [CodePen](https://codepen.io/donaldrichards)
+- 💻 [Dev.to](https://dev.to/donrichards) | 📷 [CodePen](https://codepen.io/donaldrichards)
 
 ---
 
