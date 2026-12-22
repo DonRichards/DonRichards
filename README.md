@@ -24,11 +24,10 @@ If you're interested in Islandora, Drupal, or custom repository solutions, check
 
 ### 🚀 Skills & Technologies
 
-- **Languages:** Python, PHP, JavaScript, SQL
-- **Platforms & Tools:** Docker, Kubernetes, AWS, Traefik, Grafana, Solr, Lucene, Islandora, Drupal, Dataverse
-- **AI & Data:** Retrieval-Augmented Generation (RAG), LangChain, OpenAI API, Pinecone, Whisper, Semantic Search
-- **Libraries & Frameworks:** Express.js, TensorFlow, Scikit-Learn, Pandas
-- **Others:** OpenCV, Selenium, Linux, Vagrant
+- **Languages:** Python (quartex_migration CLI, Python 3.9 compatibility, flake8), Bash (counter_daily.sh, inactive_user_cleanup.sh, reindex.sh), Java (Dataverse build, Maven stage), JavaScript (Cypress e2e tests)
+- **Platforms & Tools:** Dataverse (6.12.1 upgrades, CVoc, RO-Crate, MDC metrics), Solr (reindex job), Docker, Terraform, AWS (ECS, ECS Exec, EventBridge, SSM, ECR), GitHub Actions, PostgreSQL, Git (conflict resolution, PR reviews)
+- **Libraries & Frameworks:** Cypress, PrimeFaces/Bootstrap, Node.js
+- **Others:** Islandora-to-Dataverse migration, hash-based file verification, Linux
 
 ---
 
